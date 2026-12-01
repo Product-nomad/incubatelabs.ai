@@ -1,0 +1,392 @@
+{
+ "month": "2026-12",
+ "run_at": "2026-12-01T07:07:58+00:00",
+ "spent_usd": 0.2408,
+ "cap_usd": 0.5,
+ "skipped": [],
+ "results": {
+  "does the EU AI Act apply to UK businesses": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "eur-lex.europa.eu",
+     "digital-strategy.ec.europa.eu",
+     "ai-act-service-desk.ec.europa.eu"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "workday.com",
+     "hyplon.com"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "digital-strategy.ec.europa.eu",
+     "bratby.law",
+     "dma.org.uk",
+     "apexinsurancebrokers.co.uk",
+     "blakemorgan.co.uk",
+     "rec.uk.com",
+     "higgsllp.co.uk",
+     "tempoaudits.com",
+     "charlesrussellspeechlys.com"
+    ]
+   }
+  },
+  "is there a UK AI Act": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "commonslibrary.parliament.uk",
+     "researchbriefings.files.parliament.uk",
+     "dentons.com",
+     "lordslibrary.parliament.uk",
+     "sportsgovernanceacademy.org.uk"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "dentons.com",
+     "dpo-consulting.com",
+     "airegulations.co.uk"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "commonslibrary.parliament.uk",
+     "bratby.law",
+     "burges-salmon.com",
+     "twobirds.com",
+     "post.parliament.uk",
+     "bbc.co.uk",
+     "techradar.com",
+     "terralex.org",
+     "nottingham.ac.uk"
+    ]
+   }
+  },
+  "AI policy template for small business": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "senri.co.uk",
+     "bluecanvas.ai",
+     "anywayventures.com",
+     "pilotsheet.co.uk"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "crettyarddigital.ie",
+     "attentapartners.com",
+     "valuestreamai.com",
+     "gc.ai",
+     "skillmammoth.com"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "bluecanvas.ai",
+     "primewise.co.uk",
+     "learnaiskills.co.uk",
+     "aipolicyworks.com",
+     "business.theaieducator.io",
+     "secureai.one",
+     "gopurple.ai",
+     "tessgroup.co.uk",
+     "aigroundrules.com",
+     "vitalintegrators.com"
+    ]
+   }
+  },
+  "how to automate supplier invoices into Xero": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "central.xero.com",
+     "dext.com",
+     "approvalmax.com",
+     "lightyear.cloud",
+     "help.dext.com"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "xero.com",
+     "airdocai.com",
+     "vatextract.com",
+     "ecomsellertool.com"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "xero.com",
+     "boldit.co.uk",
+     "rivulo.ai",
+     "roguedigital.ai",
+     "amaka.com",
+     "gotofu.com",
+     "zapier.com",
+     "zaharasoftware.com"
+    ]
+   }
+  },
+  "AI receptionist for trades UK": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "tradecaller.co.uk",
+     "tradereceptionist.com",
+     "ringverity.co.uk",
+     "sayora.ai",
+     "talktrade.ai",
+     "orbisai.co.uk"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "nexgenaisystems.com",
+     "tradecall24.co.uk",
+     "sayora.ai",
+     "heyitsclara.com"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "tradereceptionist.com",
+     "staff-track.com",
+     "jobbell.co.uk",
+     "tradehalo.co.uk",
+     "refluentai.com",
+     "tradevoice.uk",
+     "sortedcalls.co.uk",
+     "tradehand.com",
+     "powerednow.com",
+     "mytradebuddy.co"
+    ]
+   }
+  },
+  "automate quotes for electricians": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "zappyapp.co.uk",
+     "quotato.me",
+     "tradeplanapp.com",
+     "abbax.eu"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "elec-mate.com"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "zipflow.co.uk",
+     "extraflowdoc.com",
+     "auctaai.co.uk",
+     "zappyapp.co.uk",
+     "elec-mate.com",
+     "yourtradebase.com",
+     "growyourtrade.com",
+     "learn.ynteractive.com",
+     "liftup.tech"
+    ]
+   }
+  },
+  "AI literacy training for staff": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "bsigroup.com",
+     "qa.com",
+     "insightfulai.co.uk",
+     "jisc.ac.uk",
+     "growthperformance.co.uk",
+     "applytosupply.digitalmarketplace.service.gov.uk",
+     "gov.uk"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "vdf.ai",
+     "viktor.com",
+     "sfailabs.com",
+     "kubicle.com"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "digital-strategy.ec.europa.eu",
+     "aigovernance.co.uk",
+     "parentzone.org.uk",
+     "nationalcentreforai.jiscinvolve.org",
+     "newtotraining.com",
+     "capytech.co.uk",
+     "qa.com",
+     "freevacy.com"
+    ]
+   }
+  },
+  "how can a small business use AI": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "gov.uk",
+     "xero.com",
+     "chatgpt.com",
+     "canva.com",
+     "mailchimp.com",
+     "zapier.com",
+     "ico.org.uk"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "medium.com",
+     "aws.amazon.com",
+     "brucepro.com",
+     "p3ctech.com",
+     "business.linkedin.com",
+     "simular.ai"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "perplexity.ai",
+     "legacy.sba.gov",
+     "microsoft.com",
+     "verizon.com",
+     "salesforce.com",
+     "wix.com",
+     "shopify.com",
+     "vistaprint.co.uk",
+     "ringcentral.com",
+     "british-business-bank.co.uk"
+    ]
+   }
+  },
+  "AI consultant for small business UK": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "augustova.co.uk",
+     "aiagencyplus.com",
+     "beyondarc.co.uk",
+     "deborahbutler.me",
+     "heybrb.ai"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "help4it.co.uk",
+     "remotehumans.ai",
+     "espressio.ai",
+     "theaiconsultancy.ai"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "makeautomations.ai",
+     "elevatewith-ai.co.uk",
+     "integroai.tech",
+     "agenticai.associates",
+     "clevermerchants.com",
+     "thebusinesssuccessconsultant.com",
+     "solugenius.com",
+     "ajairu.ai",
+     "ventaro.ai",
+     "wisesolutions.uk"
+    ]
+   }
+  },
+  "letting agent repair request automation": {
+   "chat_gpt": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "asklettie.com",
+     "leto.ai",
+     "remi.properties",
+     "defectly.io",
+     "tenote.co.uk"
+    ]
+   },
+   "gemini": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "tasktenant.com",
+     "plentific.com"
+    ]
+   },
+   "perplexity": {
+    "cited": false,
+    "mentioned": false,
+    "sources": [
+     "sortx.co.uk",
+     "autoprop.ai",
+     "propertypilot.live",
+     "asklettie.com",
+     "lettingguru.co.uk",
+     "leto.ai",
+     "evo-pm.com",
+     "mikeautomations.github.io",
+     "socialboostagency.co.uk",
+     "realestate.oyik.ai"
+    ]
+   }
+  }
+ },
+ "mentions": {
+  "total": 0,
+  "questions": []
+ }
+}
