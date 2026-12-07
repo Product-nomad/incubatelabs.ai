@@ -2,6 +2,13 @@
 
 All notable user-visible changes. Format: [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.4.3] — 2026-12-07
+
+### Changed
+AI regulation watch, 7 November to 7 December 2026. Last reviewed moved to 7 December 2026 on the two guides below only.
+- /guides/uk-ai-act/: the short answer adds that a House of Commons Business, Innovation, Science and Trade Committee report of 18 November 2026, *Guardrails for growth: AI safety and security* (HC 689), called for an AI safety and security bill and a statutory regulator. The government is due to respond by 18 January 2027, and nothing changes for small businesses yet ([UK Parliament](https://publications.parliament.uk/pa/cm5902/cmselect/cmbeis/689/report.html)). Added as source 12.
+- /guides/eu-ai-act-uk/: new "If you're in Northern Ireland" section. Since 10 November 2026 the EU AI Act has applied in Northern Ireland under the Windsor Framework, but only to AI closely integrated with physical products placed on the NI market. It doesn't apply to standalone AI software or to businesses that only use AI tools (DBT guidance of 4 November 2026, [GOV.UK](https://www.gov.uk/government/publications/partial-application-of-the-eu-ai-act-in-northern-ireland)). Added as source 7.
+
 ## [1.4.2] — 2026-11-23
 
 ### Changed

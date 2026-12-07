@@ -6,13 +6,13 @@ title: "Does the EU AI Act Apply to UK Businesses? (2026 Guide)"
 meta_description: "Plain-English guide for UK small businesses: when the EU AI Act applies, what's in force now, what was delayed to 2027, and what to do this month."
 h1: "Does the EU AI Act apply to your UK business?"
 published: 2026-10-12
-last_reviewed: 2026-11-23
+last_reviewed: 2026-12-07
 schema: Article + FAQPage
 ---
 
 # Does the EU AI Act apply to your UK business?
 
-**Last reviewed: 23 November 2026.** Practical guidance, not legal advice.
+**Last reviewed: 7 December 2026.** Practical guidance, not legal advice.
 
 ## The short answer
 
@@ -39,6 +39,12 @@ Screening CVs, deciding who gets credit, scoring staff performance, setting pric
 - **Yes:** these are "high-risk" uses. The full rules start on 2 December 2027, but the UK's own rules on automated decisions already apply. Get advice before you build or buy.
 
 Whatever your answers, one rule applies to every business in scope: **AI literacy**. That's covered below.
+
+## If you're in Northern Ireland
+
+Since 10 November 2026, the EU AI Act has also applied inside Northern Ireland under the Windsor Framework, but only to AI that is built into physical products placed on the Northern Ireland market, such as a smart speaker or a toy with an AI assistant. Government guidance published on 4 November 2026 says it doesn't apply to standalone AI software, apps or online tools, and doesn't affect a Northern Ireland business simply because it uses AI tools to run its work.
+
+So if you make, import or distribute products with AI inside them for sale in Northern Ireland, read the government guidance. If you only use AI tools, nothing extra applies because you're in Northern Ireland. The three questions above still decide whether the Act reaches you through EU customers.
 
 ## Who the Act calls what
 
@@ -142,3 +148,4 @@ No law requires a small business to hold one. [ISO/IEC 42001](/guides/iso-42001-
 4. [EU AI Act update: Digital Omnibus finalises 8 compliance changes (Orrick)](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes)
 5. [Commission guidelines on Article 50, deployer obligations (McCann FitzGerald)](https://www.mccannfitzgerald.com/knowledge/data-privacy-and-cyber-risk/ai-transparency-european-commissions-guidelines-on-article-50-part-2-deployer-obligations)
 6. [Commission Implementing Decision (EU) 2026/2274 on harmonised standards, EN 18286 (EUR-Lex)](https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj)
+7. [Department for Business, Innovation, Science and Trade: partial application of the EU AI Act in Northern Ireland, 4 November 2026 (GOV.UK)](https://www.gov.uk/government/publications/partial-application-of-the-eu-ai-act-in-northern-ireland)
